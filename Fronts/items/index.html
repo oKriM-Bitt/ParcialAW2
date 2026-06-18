@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Componentes - PC Store</title>
+    <link rel="stylesheet" href="/styles/style.css" />
+</head>
+<body>
+
+    <nav>
+        <span>🖥️ PC Store</span>
+        <a href="/items">Componentes</a>
+        <a href="/procedimiento">Inventario</a>
+        <a href="/cerrar-sesion" class="logout">Cerrar sesión</a>
+    </nav>
+
+    <main>
+        <h1>Catálogo de Componentes</h1>
+        <!-- Consigna 1 - Contenedor donde se renderizan las cards desde la API -->
+        <div id="contenedor" class="grilla">
+            <p class="estado">Cargando componentes...</p>
+        </div>
+    </main>
+
+    <script src="/js/items.js"></script>
+
+</body>
+</html>

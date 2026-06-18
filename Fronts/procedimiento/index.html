@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inventario - PC Store</title>
+    <link rel="stylesheet" href="/styles/style.css" />
+</head>
+<body>
+
+    <nav>
+        <span>🖥️ PC Store</span>
+        <a href="/items">Componentes</a>
+        <a href="/procedimiento">Inventario</a>
+        <a href="/cerrar-sesion" class="logout">Cerrar sesión</a>
+    </nav>
+
+    <main>
+        <h1>Valor del Inventario</h1>
+
+        <!-- Consigna 2 - Descripción del procedimiento para el usuario -->
+        <p class="descripcion">
+            Este procedimiento calcula el valor total del inventario multiplicando
+            el precio de cada componente por su stock disponible, y sumando todos los resultados.
+        </p>
+
+        <button class="btn-ejecutar" id="btn-calcular">Calcular inventario</button>
+
+        <!-- Consigna 2 - Resultado del procedimiento -->
+        <div id="resultado" class="resultado">
+            <p id="mensaje"></p>
+            <p class="total" id="total"></p>
+        </div>
+    </main>
+
+    <script src="/js/procedimiento.js"></script>
+
+</body>
+</html>

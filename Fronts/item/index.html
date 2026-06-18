@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Componente - PC Store</title>
+    <link rel="stylesheet" href="/styles/style.css" />
+</head>
+<body>
+
+    <nav>
+        <span>🖥️ PC Store</span>
+        <a href="/items">Componentes</a>
+        <a href="/procedimiento">Inventario</a>
+        <a href="/cerrar-sesion" class="logout">Cerrar sesión</a>
+    </nav>
+
+    <main>
+        <h1>Detalle del Componente</h1>
+        <!-- Consigna 1 - Contenedor del item consultado por query string ?id= -->
+        <div id="contenedor">
+            <p class="estado">Cargando componente...</p>
+        </div>
+    </main>
+
+    <script src="/js/item.js"></script>
+
+</body>
+</html>
